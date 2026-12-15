@@ -4,6 +4,14 @@ No sibling PiCMD or PoC checkout is needed. The source, FatFs, network drivers,
 boot assets and radio firmware are included with their license notices.
 Run the following commands in PowerShell 7 from the project root.
 
+Deployment requires an already working
+[xlar54/PiCMD](https://github.com/xlar54/PiCMD) installation from branch
+[`main`](https://github.com/xlar54/PiCMD/tree/main), commit
+[`a6f0a69`](https://github.com/xlar54/PiCMD/commit/a6f0a69) or a later revision
+of that branch. Verify the base PiCMD installation before adding this extension;
+the self-contained build here does not replace that runtime prerequisite.
+See [INSTALL.md](INSTALL.md).
+
 ## Requirements
 
 - Arm GNU Toolchain `arm-none-eabi`; verified with 13.3.Rel1 (GCC 13.3.1).

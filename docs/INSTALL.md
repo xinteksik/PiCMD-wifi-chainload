@@ -1,5 +1,17 @@
 # Installing the WiFiBoot extension for PiCMD
 
+## Required base installation
+
+First install and verify a working
+[xlar54/PiCMD](https://github.com/xlar54/PiCMD) installation from branch
+[`main`](https://github.com/xlar54/PiCMD/tree/main), using commit
+[`a6f0a69`](https://github.com/xlar54/PiCMD/commit/a6f0a69) or a later revision
+of that branch. Confirm that PiCMD boots and works with your Raspberry Pi,
+CMD boot ROM and disk images before adding WiFiBoot. This working PiCMD
+installation is a prerequisite: WiFiBoot is an add-on to it.
+
+## Add WiFiBoot
+
 WiFiBoot runs first, writes local network time to `/PICMD-RTC.TXT`, and starts
 your PiCMD `kernel.img`. The target must include the PiCMD PR #30 RTC-file
 reader and use the supported ARM32 entry profile. The user has confirmed

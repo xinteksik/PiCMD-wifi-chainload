@@ -1,5 +1,15 @@
 # WiFiBoot: a Wi-Fi/NTP boot extension for PiCMD
 
+**Required prerequisite:** a working installation of
+[xlar54/PiCMD](https://github.com/xlar54/PiCMD), branch
+[`main`](https://github.com/xlar54/PiCMD/tree/main), at commit
+[`a6f0a69`](https://github.com/xlar54/PiCMD/commit/a6f0a69) or a later revision
+of that branch. First install and verify PiCMD with your Raspberry Pi, CMD
+boot ROM and disk images. Then add WiFiBoot to that working installation.
+
+This project is an add-on to xlar54/PiCMD. The working base installation and
+the minimum PiCMD revision above are prerequisites for using this extension.
+
 WiFiBoot runs before PiCMD. It connects through the Raspberry Pi's onboard
 Wi-Fi, obtains network time, writes `/PICMD-RTC.TXT`, closes the filesystem,
 and starts a separate ARM32 kernel. PiCMD can restore its emulated clock from
