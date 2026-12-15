@@ -1,0 +1,9 @@
+# Separate WiFiBoot application. Keep PiCMD's options.txt separate.
+arm_64bit=0
+kernel=wifiboot.img
+kernel_address=0x1f00000
+force_turbo=1
+disable_splash=1
+hdmi_force_hotplug=1
+hdmi_group=2
+hdmi_mode=16

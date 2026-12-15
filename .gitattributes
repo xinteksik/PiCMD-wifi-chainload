@@ -1,0 +1,6 @@
+# Preserve bytes: firmware/NVRAM and tested source snapshots have exact hashes.
+* -text
+*.bin binary
+*.elf binary
+*.dat binary
+*.clm_blob binary

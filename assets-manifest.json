@@ -1,0 +1,77 @@
+{
+  "description": "Boot and radio assets distributed with the standalone WiFiBoot source package",
+  "files": [
+    {
+      "path": "assets/boot/bootcode.bin",
+      "sha256": "12c6b5fdd893ff60cddbad0fa8aea0ebd5328ed2a9cd39a2a09d7ac99621d5bf"
+    },
+    {
+      "path": "assets/boot/fixup.dat",
+      "sha256": "ed813bc35c597b59705ab765d3e7cfd70d185cafef5bcd5486614ab1a1b90268"
+    },
+    {
+      "path": "assets/boot/LICENCE.broadcom",
+      "sha256": "c7283ff51f863d93a275c66e3b4cb08021a5dd4d8c1e7acc47d872fbe52d3d6b"
+    },
+    {
+      "path": "assets/boot/start.elf",
+      "sha256": "36695b73b2d1473d2d20866f1f59da814d7bfc500cb7493096c8d5ca5767e58d"
+    },
+    {
+      "path": "assets/wlan-firmware/brcmfmac43430-sdio.bin",
+      "sha256": "0717f8e798f3962230e76e9d840385ba127a38d31d6a55acd5c97cf53e4acc9d"
+    },
+    {
+      "path": "assets/wlan-firmware/brcmfmac43430-sdio.clm_blob",
+      "sha256": "3376b9c9b32d16bf762e21c7fafb665365070ae240d092498d0d1987c22022aa"
+    },
+    {
+      "path": "assets/wlan-firmware/brcmfmac43430-sdio.txt",
+      "sha256": "f73a5e2cb93866e172b4d9da48f4f786f2903ae7fa2b739ffc3d4164f62dda2d"
+    },
+    {
+      "path": "assets/wlan-firmware/brcmfmac43436-sdio.bin",
+      "sha256": "510a7dd1e056199b309425548ee0bd846993a1837ac7fa1e4d3e641f05a1327a"
+    },
+    {
+      "path": "assets/wlan-firmware/brcmfmac43436-sdio.clm_blob",
+      "sha256": "fce7cbb62ffa6a5a65ca97b13f6fbf28d06c02d986c2072d65bf72164755fc34"
+    },
+    {
+      "path": "assets/wlan-firmware/brcmfmac43436-sdio.txt",
+      "sha256": "ba8d26d2c405b5a5f3f69d301799116588f820f63ea74e14916caeee0fa78225"
+    },
+    {
+      "path": "assets/wlan-firmware/brcmfmac43436s-sdio.bin",
+      "sha256": "68b9bcc9855d91733cd44c21de4cb507c91b0d32d838c0696def5eb96c99e2de"
+    },
+    {
+      "path": "assets/wlan-firmware/brcmfmac43436s-sdio.txt",
+      "sha256": "188e8f28430992feff1c46aa59c01e2cc158d7a5b1ee765f42726fde4d57e16a"
+    },
+    {
+      "path": "assets/wlan-firmware/brcmfmac43455-sdio.bin",
+      "sha256": "3075cb0bdc4b28ed4f08e01b1a216d0ebc70f4022d9d3272a4a43b3c90456e60"
+    },
+    {
+      "path": "assets/wlan-firmware/brcmfmac43455-sdio.clm_blob",
+      "sha256": "9823842cae9fb9a5dd1e5fb31f595516ec7deee341354bef30bb3026eee29cc1"
+    },
+    {
+      "path": "assets/wlan-firmware/brcmfmac43455-sdio.txt",
+      "sha256": "dcac2fbe1ab246cd5c3c917a4b3f94ae9694fba3ab0eb45aa17ec7a9d7f432f5"
+    },
+    {
+      "path": "assets/wlan-firmware/LICENCE.broadcom_bcm43xx",
+      "sha256": "1f3f8e5e129d473143857482fc9c349ecf4841ea372ddae43b21461d05ad8142"
+    },
+    {
+      "path": "assets/wlan-firmware/LICENCE.cypress",
+      "sha256": "519fd356795b63934df87e783f30dfb929ed680518acb65203c1daa1ebe40bdc"
+    },
+    {
+      "path": "assets/wlan-firmware/LICENCE.synaptics",
+      "sha256": "34c6e47c39331e002472985bf61de2090f6ef22888981185aa0bf1f3b318110d"
+    }
+  ]
+}

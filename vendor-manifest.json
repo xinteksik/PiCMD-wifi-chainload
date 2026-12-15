@@ -1,0 +1,367 @@
+{
+  "repository": "https://github.com/radius75/PiCMD",
+  "commit": "fbe362d6648783f1bbfe943faf3205e89abb339d",
+  "files": [
+    {
+      "source": "src/network/bcdc.cpp",
+      "destination": "src/network/bcdc.cpp",
+      "sha256": "5e8afce079ffbb0d91fe80046b905a042cfddf8ce4cc5535edb638e41c4c3bdf"
+    },
+    {
+      "source": "src/network/bcdc.h",
+      "destination": "src/network/bcdc.h",
+      "sha256": "9dff50df626132e90edab2021c0a8af91b89ed731442de3f19e45fded4c74def"
+    },
+    {
+      "source": "src/network/brcmevent.cpp",
+      "destination": "src/network/brcmevent.cpp",
+      "sha256": "0bd12f9b5f0753e308f757437a241c44129793918525a705d4797504eb79dc89"
+    },
+    {
+      "source": "src/network/brcmevent.h",
+      "destination": "src/network/brcmevent.h",
+      "sha256": "38c7166c00eef3d5e206012a9a4eaba912fce4fb3d1d6518fc18a995b53a6f53"
+    },
+    {
+      "source": "src/network/brcm_chip.cpp",
+      "destination": "src/network/brcm_chip.cpp",
+      "sha256": "8b0f6d24f4890833cc4dcbdde3e10b5525f0c1455645f62901066c97221ae59a"
+    },
+    {
+      "source": "src/network/brcm_chip.h",
+      "destination": "src/network/brcm_chip.h",
+      "sha256": "de3b3b1c421f0e2413bc1130211918eca936c2d2d78374245b3a721a5c3155fc"
+    },
+    {
+      "source": "src/network/sdpcm.cpp",
+      "destination": "src/network/sdpcm.cpp",
+      "sha256": "59931dd5e1c15a5315e212297565db6b5d09e2dae719fdad8e6aca7bf95eaee1"
+    },
+    {
+      "source": "src/network/sdpcm.h",
+      "destination": "src/network/sdpcm.h",
+      "sha256": "b51b6eae30e0cc09be8faa9c409a2d784fa70691899b57c45ff542dbb9c07c9f"
+    },
+    {
+      "source": "src/network/sha1.cpp",
+      "destination": "src/network/sha1.cpp",
+      "sha256": "b996e1d1ee0dacf0964f6c9ec3cd8c745a9be478be59f35ae85e7c4f708a5bd2"
+    },
+    {
+      "source": "src/network/sha1.h",
+      "destination": "src/network/sha1.h",
+      "sha256": "1aa54d2881f7972e108a9789426c4bde1b1d25e4e3660dafea969d82943209f9"
+    },
+    {
+      "source": "src/network/wifi_data_link.cpp",
+      "destination": "src/network/wifi_data_link.cpp",
+      "sha256": "622595c4bffa1bd3d796d8f570d7f84e143b32162afe6ca9bd2603b9bfd9e8b1"
+    },
+    {
+      "source": "src/network/wifi_data_link.h",
+      "destination": "src/network/wifi_data_link.h",
+      "sha256": "af3f61a62f44a3fa9c28bb2cdd8dfa2185526241ade90e9be0cc57d4750985d9"
+    },
+    {
+      "source": "src/network/wifi_sdio.cpp",
+      "destination": "src/network/wifi_sdio.cpp",
+      "sha256": "2bf0a47d93582a0ce87b42fb2a92d9f26f9ec111838adc6cd035ee2fcb9a871a"
+    },
+    {
+      "source": "src/network/wifi_sdio.h",
+      "destination": "src/network/wifi_sdio.h",
+      "sha256": "89a89e6f92224b16b2421cc17b0db7ff2a2179151c948bb7ccbf5a3ffe76995d"
+    },
+    {
+      "source": "src/network/wpa2.cpp",
+      "destination": "src/network/wpa2.cpp",
+      "sha256": "47564db47bfa537a10435f85be5f03be0e421421c2001d9e626260e62d0e5de4"
+    },
+    {
+      "source": "src/network/wpa2.h",
+      "destination": "src/network/wpa2.h",
+      "sha256": "fce855815f65cd3f9b3517b466980bb306c79cfd39a09f7b6e3f301004a24292"
+    },
+    {
+      "source": "src/rpi/bcm2835int.h",
+      "destination": "src/rpi/bcm2835int.h",
+      "sha256": "028afac18f64f0ba3419f6a40ac1f84424572c47d38aee447bc4856df40dd0f5"
+    },
+    {
+      "source": "src/rpi/cache.h",
+      "destination": "src/rpi/cache.h",
+      "sha256": "e751c944b54ee14515391ea91317818928ea0b3b9818508cb43f17a5b5c1ca8a"
+    },
+    {
+      "source": "src/rpi/diskio.h",
+      "destination": "src/rpi/diskio.h",
+      "sha256": "213ac18e8580d5ddefa27cb33c0ec8d7500ffd05dd74e81a1e632eb8a65c9a62"
+    },
+    {
+      "source": "src/rpi/emmc.h",
+      "destination": "src/rpi/emmc.h",
+      "sha256": "bd8e77eea865fed8041c01596d076acd0786e5f6ea3bca6626933d597f4e89f7"
+    },
+    {
+      "source": "src/rpi/interrupt.h",
+      "destination": "src/rpi/interrupt.h",
+      "sha256": "efbf4e84e70748d6ad301063c35c5e3797f44b8543eb60074b17ae83ab5b6bde"
+    },
+    {
+      "source": "src/rpi/ntpclient.h",
+      "destination": "src/rpi/ntpclient.h",
+      "sha256": "288a4a837f66a44c8e4a9e408d2abe8aaf3e351c71c9ffd48bbe6e9a15324b7c"
+    },
+    {
+      "source": "src/rpi/performance.h",
+      "destination": "src/rpi/performance.h",
+      "sha256": "6c3d98470caa4b4ecba4b3fb721167d3d77bb95651d53c461aa382cb38d879d5"
+    },
+    {
+      "source": "src/rpi/rpi-aux.h",
+      "destination": "src/rpi/rpi-aux.h",
+      "sha256": "fae2c1e23f533992bd011fc3f8f7fdda5d79a438e1f8c9c028f0a177b7f4b757"
+    },
+    {
+      "source": "src/rpi/rpi-base.h",
+      "destination": "src/rpi/rpi-base.h",
+      "sha256": "f76b4b3cf7907cdea52ba9cb555d7a88353d2e0ca3aebd03d6bd19d4ed0113aa"
+    },
+    {
+      "source": "src/rpi/rpi-gpio.h",
+      "destination": "src/rpi/rpi-gpio.h",
+      "sha256": "299a50b60ca09b351f5e4d00d9c946b55e2083c23bd23dc3ffbdc3b177decbf5"
+    },
+    {
+      "source": "src/rpi/rpi-i2c.h",
+      "destination": "src/rpi/rpi-i2c.h",
+      "sha256": "300e7019482a5d8a7656004b1ff6d0b0f639ce05b8c0315a898a3f314ec1c909"
+    },
+    {
+      "source": "src/rpi/rpi-interrupts.h",
+      "destination": "src/rpi/rpi-interrupts.h",
+      "sha256": "5f4aa37a8323d05bb86605e6f3a22b6bddd24bb78a69eb52bceac49eb4a14057"
+    },
+    {
+      "source": "src/rpi/rpi-mailbox-interface.h",
+      "destination": "src/rpi/rpi-mailbox-interface.h",
+      "sha256": "bfd15a1baf681c48dad67ab4b0000f51a3e2cb2cb5a8e4c22dfe21fda93b9b1b"
+    },
+    {
+      "source": "src/rpi/rpi-mailbox.h",
+      "destination": "src/rpi/rpi-mailbox.h",
+      "sha256": "fa79e9538262e4d141740f76d0947166e11383dc3d226be7440f0f5f797a6e45"
+    },
+    {
+      "source": "src/rpi/rpihardware.h",
+      "destination": "src/rpi/rpihardware.h",
+      "sha256": "11fc9a8b6d1af2dff876356f6e88464aa952499b568afa94ad85b8c5f61983e6"
+    },
+    {
+      "source": "src/rpi/spinlock.h",
+      "destination": "src/rpi/spinlock.h",
+      "sha256": "a444faf726712a25a42debffc1756ab6049d7177ea89ee70c5cd5fd76fef1100"
+    },
+    {
+      "source": "src/rpi/startup.h",
+      "destination": "src/rpi/startup.h",
+      "sha256": "3faef36fa0c503c60971880aa209542e479343a5308828b88fed267f45ddb22d"
+    },
+    {
+      "source": "src/rpi/timer.h",
+      "destination": "src/rpi/timer.h",
+      "sha256": "29b1e18d9946f01aedc3bae4c9c4f82cd2c63e587f2f615a3ac197acceb510bd"
+    },
+    {
+      "source": "src/fatfs/ff.cpp",
+      "destination": "src/fatfs/ff.cpp",
+      "sha256": "51727a664044d9554b1461c64cce9d1d499810c35495c5d6239261497d4e750d"
+    },
+    {
+      "source": "src/fatfs/ff.h",
+      "destination": "src/fatfs/ff.h",
+      "sha256": "ce730d57d0b76d0e4e99fef4a5bec3aeddcd094f00fd797fd36cd535e6561f62"
+    },
+    {
+      "source": "src/fatfs/ffconf.h",
+      "destination": "src/fatfs/ffconf.h",
+      "sha256": "2d9be888b793bc5c835e02632ed0a5b1793250908b5597f4d0b735d33ddb5d26"
+    },
+    {
+      "source": "src/fatfs/integer.h",
+      "destination": "src/fatfs/integer.h",
+      "sha256": "599eda8a474281ac4bae2ab0322b29cd1469dc7d9d9fcb2477f27b3e4a078bc7"
+    },
+    {
+      "source": "src/rpi/armc-start.S",
+      "destination": "src/rpi/armc-start.S",
+      "sha256": "3fb723b846e26be6d240dcd9995d66f6108fa2267e6170d0c9ea77975ae48419"
+    },
+    {
+      "source": "src/rpi/armc-cstartup.c",
+      "destination": "src/rpi/armc-cstartup.c",
+      "sha256": "5cac5d6529f22d7551887c062f1255f288e841aebcb0adf2f531531fd661525d"
+    },
+    {
+      "source": "src/rpi/armc-cstubs.c",
+      "destination": "src/rpi/armc-cstubs.c",
+      "sha256": "9dcd5129ba3bb9fd3279b51ad731602ed02d853125fff04cb5eab0f906ec5824"
+    },
+    {
+      "source": "src/rpi/armc-cppstubs.cpp",
+      "destination": "src/rpi/armc-cppstubs.cpp",
+      "sha256": "707fd862e4f390243f48b50735bac4b44bfd8855a38737ccf72a1fcf0d1692c9"
+    },
+    {
+      "source": "src/rpi/exception.c",
+      "destination": "src/rpi/exception.c",
+      "sha256": "77947cd0c015c0bac33d4bcde569b07cf06e3c957893cdd0b204c7e2587172e5"
+    },
+    {
+      "source": "src/rpi/cache.c",
+      "destination": "src/rpi/cache.c",
+      "sha256": "4a4520278bea4f3c6a25bdccedbf6e8b68a3a620fb199b2f207ccd25a6bb5994"
+    },
+    {
+      "source": "src/rpi/rpi-aux.c",
+      "destination": "src/rpi/rpi-aux.c",
+      "sha256": "dcfdb30621b0252b6e34a49eec8b3498c2bf8c5e28516ca0edbd396abc22f9ff"
+    },
+    {
+      "source": "src/rpi/rpi-gpio.c",
+      "destination": "src/rpi/rpi-gpio.c",
+      "sha256": "b806a002ff126c981064e11a7eef8152a4cf768c52a4b127ff674c6f85f8414e"
+    },
+    {
+      "source": "src/rpi/rpi-mailbox.c",
+      "destination": "src/rpi/rpi-mailbox.c",
+      "sha256": "3878b877408d8e32db41f2842b886f92e327b8befa746808338433fb2c75d57d"
+    },
+    {
+      "source": "src/rpi/rpi-mailbox-interface.c",
+      "destination": "src/rpi/rpi-mailbox-interface.c",
+      "sha256": "12c971ffb190320edac083f5569ad7f489becfeb984d2646a61d775d57266215"
+    },
+    {
+      "source": "src/rpi/emmc.cpp",
+      "destination": "src/rpi/emmc.cpp",
+      "sha256": "59e532678beb5e45060ef61f7b584400a6ce9672008612b028f275f90728a3cb"
+    },
+    {
+      "source": "src/ui/xga_font_data.c",
+      "destination": "src/ui/xga_font_data.c",
+      "sha256": "1395c7f58a35dd49cb5d3d79c64251157c6457ad5a88ae18324b9ca6401b96bd"
+    },
+    {
+      "source": "src/ui/xga_font_data.h",
+      "destination": "src/ui/xga_font_data.h",
+      "sha256": "ab6c5f9c3a63d044483ef0f7748104a8dff2726da556c353c191af296f1c05ac"
+    },
+    {
+      "source": "LICENSE",
+      "destination": "LICENSE",
+      "sha256": "0b383d5a63da644f628d99c33976ea6487ed89aaa59f0b3257992deac1171e6b"
+    },
+    {
+      "source": "linker.ld",
+      "destination": "linker.ld",
+      "sha256": "d07537e6cb63a8de69e5e2a8a6bcaa2b16d0899da1129139075715faa8a8fe68"
+    },
+    {
+      "source": "3rdPartyFiles.txt",
+      "destination": "3rdPartyFiles.txt",
+      "sha256": "fb0ebb327d76221a298662b7bf3f8ba5f0b11b8abf8aababbf1ab81397a178a6"
+    },
+    {
+      "source": "wlan-firmware/brcmfmac43430-sdio.bin",
+      "destination": "assets/wlan-firmware/brcmfmac43430-sdio.bin",
+      "sha256": "0717f8e798f3962230e76e9d840385ba127a38d31d6a55acd5c97cf53e4acc9d"
+    },
+    {
+      "source": "wlan-firmware/brcmfmac43430-sdio.clm_blob",
+      "destination": "assets/wlan-firmware/brcmfmac43430-sdio.clm_blob",
+      "sha256": "3376b9c9b32d16bf762e21c7fafb665365070ae240d092498d0d1987c22022aa"
+    },
+    {
+      "source": "wlan-firmware/brcmfmac43430-sdio.txt",
+      "destination": "assets/wlan-firmware/brcmfmac43430-sdio.txt",
+      "sha256": "f73a5e2cb93866e172b4d9da48f4f786f2903ae7fa2b739ffc3d4164f62dda2d"
+    },
+    {
+      "source": "wlan-firmware/brcmfmac43436-sdio.bin",
+      "destination": "assets/wlan-firmware/brcmfmac43436-sdio.bin",
+      "sha256": "510a7dd1e056199b309425548ee0bd846993a1837ac7fa1e4d3e641f05a1327a"
+    },
+    {
+      "source": "wlan-firmware/brcmfmac43436-sdio.clm_blob",
+      "destination": "assets/wlan-firmware/brcmfmac43436-sdio.clm_blob",
+      "sha256": "fce7cbb62ffa6a5a65ca97b13f6fbf28d06c02d986c2072d65bf72164755fc34"
+    },
+    {
+      "source": "wlan-firmware/brcmfmac43436-sdio.txt",
+      "destination": "assets/wlan-firmware/brcmfmac43436-sdio.txt",
+      "sha256": "ba8d26d2c405b5a5f3f69d301799116588f820f63ea74e14916caeee0fa78225"
+    },
+    {
+      "source": "wlan-firmware/brcmfmac43436s-sdio.bin",
+      "destination": "assets/wlan-firmware/brcmfmac43436s-sdio.bin",
+      "sha256": "68b9bcc9855d91733cd44c21de4cb507c91b0d32d838c0696def5eb96c99e2de"
+    },
+    {
+      "source": "wlan-firmware/brcmfmac43436s-sdio.txt",
+      "destination": "assets/wlan-firmware/brcmfmac43436s-sdio.txt",
+      "sha256": "188e8f28430992feff1c46aa59c01e2cc158d7a5b1ee765f42726fde4d57e16a"
+    },
+    {
+      "source": "wlan-firmware/brcmfmac43455-sdio.bin",
+      "destination": "assets/wlan-firmware/brcmfmac43455-sdio.bin",
+      "sha256": "3075cb0bdc4b28ed4f08e01b1a216d0ebc70f4022d9d3272a4a43b3c90456e60"
+    },
+    {
+      "source": "wlan-firmware/brcmfmac43455-sdio.clm_blob",
+      "destination": "assets/wlan-firmware/brcmfmac43455-sdio.clm_blob",
+      "sha256": "9823842cae9fb9a5dd1e5fb31f595516ec7deee341354bef30bb3026eee29cc1"
+    },
+    {
+      "source": "wlan-firmware/brcmfmac43455-sdio.txt",
+      "destination": "assets/wlan-firmware/brcmfmac43455-sdio.txt",
+      "sha256": "dcac2fbe1ab246cd5c3c917a4b3f94ae9694fba3ab0eb45aa17ec7a9d7f432f5"
+    },
+    {
+      "source": "wlan-firmware/LICENCE.broadcom_bcm43xx",
+      "destination": "assets/wlan-firmware/LICENCE.broadcom_bcm43xx",
+      "sha256": "1f3f8e5e129d473143857482fc9c349ecf4841ea372ddae43b21461d05ad8142"
+    },
+    {
+      "source": "wlan-firmware/LICENCE.cypress",
+      "destination": "assets/wlan-firmware/LICENCE.cypress",
+      "sha256": "519fd356795b63934df87e783f30dfb929ed680518acb65203c1daa1ebe40bdc"
+    },
+    {
+      "source": "wlan-firmware/LICENCE.synaptics",
+      "destination": "assets/wlan-firmware/LICENCE.synaptics",
+      "sha256": "34c6e47c39331e002472985bf61de2090f6ef22888981185aa0bf1f3b318110d"
+    },
+    {
+      "source": "firmware/3b/bootcode.bin",
+      "destination": "assets/boot/bootcode.bin",
+      "sha256": "12c6b5fdd893ff60cddbad0fa8aea0ebd5328ed2a9cd39a2a09d7ac99621d5bf"
+    },
+    {
+      "source": "firmware/3b/start.elf",
+      "destination": "assets/boot/start.elf",
+      "sha256": "36695b73b2d1473d2d20866f1f59da814d7bfc500cb7493096c8d5ca5767e58d"
+    },
+    {
+      "source": "firmware/3b/fixup.dat",
+      "destination": "assets/boot/fixup.dat",
+      "sha256": "ed813bc35c597b59705ab765d3e7cfd70d185cafef5bcd5486614ab1a1b90268"
+    },
+    {
+      "source": "firmware/3b/LICENCE.broadcom",
+      "destination": "assets/boot/LICENCE.broadcom",
+      "sha256": "c7283ff51f863d93a275c66e3b4cb08021a5dd4d8c1e7acc47d872fbe52d3d6b"
+    }
+  ],
+  "description": "Upstream import provenance. Hashes describe imported versions, not modified current source files."
+}

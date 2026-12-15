@@ -1,0 +1,22 @@
+// WiFiBoot configuration, independent of PiCMD options.txt.
+ConfigVersion = 1
+BootMode = CHAINLOAD
+// Set to 1 to create diagnostic results; 0 leaves existing results untouched.
+WriteResults = 0
+
+WiFiEnabled = 1
+WiFiSSID = SSID
+WiFiPassword = Password
+// Replace with your actual two-letter uppercase country code.
+WiFiCountry = CZ
+NTPServer = 162.159.200.1
+UTCOffsetMinutes = 60
+DSTOffset = 60
+DSTRule = EU
+wifiSdioTest = 0
+
+TimeOutputFile = /PICMD-RTC.TXT
+TimeOutputFormat = PICMD_RTC
+NextKernel = /kernel.img
+NextKernelProfile = PICMD_ARM32
+OnSyncFailure = HALT

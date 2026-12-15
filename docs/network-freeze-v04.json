@@ -1,0 +1,69 @@
+{
+  "build_id": "v0.4-led-halt-921c9d7d6c36",
+  "files": [
+    {
+      "path": "src/network/bcdc.cpp",
+      "sha256": "5e8afce079ffbb0d91fe80046b905a042cfddf8ce4cc5535edb638e41c4c3bdf"
+    },
+    {
+      "path": "src/network/bcdc.h",
+      "sha256": "9dff50df626132e90edab2021c0a8af91b89ed731442de3f19e45fded4c74def"
+    },
+    {
+      "path": "src/network/brcm_chip.cpp",
+      "sha256": "6a052480445f6946468d9474d1754c45e4dc9789c9cb4052e1533f72cfcedef4"
+    },
+    {
+      "path": "src/network/brcm_chip.h",
+      "sha256": "ca15301afc8797660e1c391b4f87396b8152df8e409f8be40d21af00306cf13f"
+    },
+    {
+      "path": "src/network/brcmevent.cpp",
+      "sha256": "0bd12f9b5f0753e308f757437a241c44129793918525a705d4797504eb79dc89"
+    },
+    {
+      "path": "src/network/brcmevent.h",
+      "sha256": "38c7166c00eef3d5e206012a9a4eaba912fce4fb3d1d6518fc18a995b53a6f53"
+    },
+    {
+      "path": "src/network/sdpcm.cpp",
+      "sha256": "59931dd5e1c15a5315e212297565db6b5d09e2dae719fdad8e6aca7bf95eaee1"
+    },
+    {
+      "path": "src/network/sdpcm.h",
+      "sha256": "b51b6eae30e0cc09be8faa9c409a2d784fa70691899b57c45ff542dbb9c07c9f"
+    },
+    {
+      "path": "src/network/sha1.cpp",
+      "sha256": "b996e1d1ee0dacf0964f6c9ec3cd8c745a9be478be59f35ae85e7c4f708a5bd2"
+    },
+    {
+      "path": "src/network/sha1.h",
+      "sha256": "1aa54d2881f7972e108a9789426c4bde1b1d25e4e3660dafea969d82943209f9"
+    },
+    {
+      "path": "src/network/wifi_data_link.cpp",
+      "sha256": "622595c4bffa1bd3d796d8f570d7f84e143b32162afe6ca9bd2603b9bfd9e8b1"
+    },
+    {
+      "path": "src/network/wifi_data_link.h",
+      "sha256": "af3f61a62f44a3fa9c28bb2cdd8dfa2185526241ade90e9be0cc57d4750985d9"
+    },
+    {
+      "path": "src/network/wifi_sdio.cpp",
+      "sha256": "f7788600f9e6b9629522a2de4a6121f30d7185b7d06ae13fff9a85cb238945a0"
+    },
+    {
+      "path": "src/network/wifi_sdio.h",
+      "sha256": "9c2648cfe67c01f799ea3c974474771db00e98fedc5bd2b8a6ebceb1fb57f06c"
+    },
+    {
+      "path": "src/network/wpa2.cpp",
+      "sha256": "47564db47bfa537a10435f85be5f03be0e421421c2001d9e626260e62d0e5de4"
+    },
+    {
+      "path": "src/network/wpa2.h",
+      "sha256": "fce855815f65cd3f9b3517b466980bb306c79cfd39a09f7b6e3f301004a24292"
+    }
+  ]
+}

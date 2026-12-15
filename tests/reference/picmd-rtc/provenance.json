@@ -1,0 +1,15 @@
+{
+  "repository": "https://github.com/radius75/PiCMD",
+  "commit": "fbe362d6648783f1bbfe943faf3205e89abb339d",
+  "files": [
+    {
+      "source": "src/emulation/rtc72421.cpp",
+      "sha256": "f90d70fca8858c2007099d6269c2c26c14b6c617463053f05ee0d58437f2c6b8"
+    },
+    {
+      "source": "src/emulation/rtc72421.h",
+      "sha256": "a40e1f63645046f1992500c7865b91f8c3f3890999fc6cfaf9f1220f00d0f749"
+    }
+  ],
+  "loader_function_source_sha256": "2cc4e4e6c03840b6b6d8da04a0b56f798b0e2d005fe877ab6def24e2c0599048"
+}

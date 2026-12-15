@@ -1,0 +1,346 @@
+{
+  "origin_build_id": "v0.7-wifiboot-results-1f88f704f811",
+  "description": "Runtime source snapshot copied without changes; build scripts and packaging reorganized",
+  "files": [
+    {
+      "path": "src/boot_config.cpp",
+      "sha256": "2047f4a12ccaf64aca653569645837cbd57a9efa4819d8a5378e135b4db610d7"
+    },
+    {
+      "path": "src/boot_config.h",
+      "sha256": "e88e11174fd5c68dfc8c733ddd4678ae4d026742e909d96e40d3a3efa1eef546"
+    },
+    {
+      "path": "src/calendar.cpp",
+      "sha256": "4ce050e453c93b514006b6a8d95b3c32acfcea67d84f4c744c314363d6344693"
+    },
+    {
+      "path": "src/completion.cpp",
+      "sha256": "5ac523fc22f66ff3aad304609ea1b6cb512b664d7835073fa50af4f33bdb6925"
+    },
+    {
+      "path": "src/completion.h",
+      "sha256": "760a6c804a399df62da3b13585318c343d584a0004cd544e8070d9b883cde580"
+    },
+    {
+      "path": "src/config.cpp",
+      "sha256": "b90fbe3b58d1327fc018b1596188613a21a107c2276796c32b6376f7a2473c91"
+    },
+    {
+      "path": "src/config.h",
+      "sha256": "4b879f19453175061640e56021ee902ecfda656f1aaa46ffb61bfd3f006a7f6a"
+    },
+    {
+      "path": "src/debug.h",
+      "sha256": "0d821dc1f9de0be91000690e086783fc91fc7793785a32fb17a8719e9bfa5578"
+    },
+    {
+      "path": "src/defs.h",
+      "sha256": "aaaba59da19c423c4c2a63503b931c6a28fd549b4d8b34d23c357821f46646a8"
+    },
+    {
+      "path": "src/fatfs/ff.cpp",
+      "sha256": "7da3c41db6b545a81363ec04a0267311a8d1f5f23d409d865780b40061ee7bb5"
+    },
+    {
+      "path": "src/fatfs/ff.h",
+      "sha256": "ce730d57d0b76d0e4e99fef4a5bec3aeddcd094f00fd797fd36cd535e6561f62"
+    },
+    {
+      "path": "src/fatfs/ffconf.h",
+      "sha256": "2d9be888b793bc5c835e02632ed0a5b1793250908b5597f4d0b735d33ddb5d26"
+    },
+    {
+      "path": "src/fatfs/integer.h",
+      "sha256": "599eda8a474281ac4bae2ab0322b29cd1469dc7d9d9fcb2477f27b3e4a078bc7"
+    },
+    {
+      "path": "src/firmware.cpp",
+      "sha256": "aaaced55b56393ca05aac8b25bba5964c9cb4dc1c79e2d3155a7afce3a442b60"
+    },
+    {
+      "path": "src/firmware.h",
+      "sha256": "825cb7a98293040e79bb59e4fb7bf198f5fdee8393376fe6d478479454ec3c4b"
+    },
+    {
+      "path": "src/chain_image.cpp",
+      "sha256": "853caecc78083e128a63c4029b076cde89af477bd7b23551c79b54a8327fb21c"
+    },
+    {
+      "path": "src/chain_probe.cpp",
+      "sha256": "93b34b61cbfda3d2d8c1dd37b5dd8105f057a948bbe845b2ffffef5dc3cd801a"
+    },
+    {
+      "path": "src/chain_stub.S",
+      "sha256": "732c55d6eda89245ece491d9cc6a958979809bda2e31b51d87cdcb50f6134cb8"
+    },
+    {
+      "path": "src/chainload.cpp",
+      "sha256": "b50bd1d1d790235c395e4c26bd5f649d0855210c2c8950bf55498a8446f7c9b2"
+    },
+    {
+      "path": "src/chainload.h",
+      "sha256": "c83c7fc0365f29d534b9461e3467fa41624d9e072b72662b6722b09887538291"
+    },
+    {
+      "path": "src/indicator.cpp",
+      "sha256": "9385310306c2c1163fa5ab0aa91bd45277deafed6b2a7ffc9fe8cb30aeb21b10"
+    },
+    {
+      "path": "src/indicator.h",
+      "sha256": "dbed30a2a0ffff85e2cb0ec18dc0f55bb9945f25666c881a327d3e005661c9bd"
+    },
+    {
+      "path": "src/json.cpp",
+      "sha256": "fe98c14c9354d9124caa5efd2410381b62e3f719a74e1e747d8972904ee09ef0"
+    },
+    {
+      "path": "src/json.h",
+      "sha256": "18e41659993174e2075148ca31fa912cace5c883a04c9aa73534e7260b46ca51"
+    },
+    {
+      "path": "src/main.cpp",
+      "sha256": "fb3ed1026c62d9d5dfcb33440c261ed294f0a291b1e6b361f94d9160cb0d7525"
+    },
+    {
+      "path": "src/net_client.cpp",
+      "sha256": "c275427ee221ab2212567400edbca63744284cf7c1c8c5883e9943d56d5ef7e7"
+    },
+    {
+      "path": "src/network/bcdc.cpp",
+      "sha256": "5e8afce079ffbb0d91fe80046b905a042cfddf8ce4cc5535edb638e41c4c3bdf"
+    },
+    {
+      "path": "src/network/bcdc.h",
+      "sha256": "9dff50df626132e90edab2021c0a8af91b89ed731442de3f19e45fded4c74def"
+    },
+    {
+      "path": "src/network/brcm_chip.cpp",
+      "sha256": "6a052480445f6946468d9474d1754c45e4dc9789c9cb4052e1533f72cfcedef4"
+    },
+    {
+      "path": "src/network/brcm_chip.h",
+      "sha256": "ca15301afc8797660e1c391b4f87396b8152df8e409f8be40d21af00306cf13f"
+    },
+    {
+      "path": "src/network/brcmevent.cpp",
+      "sha256": "0bd12f9b5f0753e308f757437a241c44129793918525a705d4797504eb79dc89"
+    },
+    {
+      "path": "src/network/brcmevent.h",
+      "sha256": "38c7166c00eef3d5e206012a9a4eaba912fce4fb3d1d6518fc18a995b53a6f53"
+    },
+    {
+      "path": "src/network/sdpcm.cpp",
+      "sha256": "59931dd5e1c15a5315e212297565db6b5d09e2dae719fdad8e6aca7bf95eaee1"
+    },
+    {
+      "path": "src/network/sdpcm.h",
+      "sha256": "b51b6eae30e0cc09be8faa9c409a2d784fa70691899b57c45ff542dbb9c07c9f"
+    },
+    {
+      "path": "src/network/sha1.cpp",
+      "sha256": "b996e1d1ee0dacf0964f6c9ec3cd8c745a9be478be59f35ae85e7c4f708a5bd2"
+    },
+    {
+      "path": "src/network/sha1.h",
+      "sha256": "1aa54d2881f7972e108a9789426c4bde1b1d25e4e3660dafea969d82943209f9"
+    },
+    {
+      "path": "src/network/wifi_data_link.cpp",
+      "sha256": "622595c4bffa1bd3d796d8f570d7f84e143b32162afe6ca9bd2603b9bfd9e8b1"
+    },
+    {
+      "path": "src/network/wifi_data_link.h",
+      "sha256": "af3f61a62f44a3fa9c28bb2cdd8dfa2185526241ade90e9be0cc57d4750985d9"
+    },
+    {
+      "path": "src/network/wifi_sdio.cpp",
+      "sha256": "f7788600f9e6b9629522a2de4a6121f30d7185b7d06ae13fff9a85cb238945a0"
+    },
+    {
+      "path": "src/network/wifi_sdio.h",
+      "sha256": "9c2648cfe67c01f799ea3c974474771db00e98fedc5bd2b8a6ebceb1fb57f06c"
+    },
+    {
+      "path": "src/network/wpa2.cpp",
+      "sha256": "47564db47bfa537a10435f85be5f03be0e421421c2001d9e626260e62d0e5de4"
+    },
+    {
+      "path": "src/network/wpa2.h",
+      "sha256": "fce855815f65cd3f9b3517b466980bb306c79cfd39a09f7b6e3f301004a24292"
+    },
+    {
+      "path": "src/platform.cpp",
+      "sha256": "1044e905fd2431e3c3e01336234460d3629924ae24d622e537d0546128193ba5"
+    },
+    {
+      "path": "src/platform.h",
+      "sha256": "6cf3a2b754a37e4b8c5fdd226db13c74875fc1533efe02ccfd15954b06ac1809"
+    },
+    {
+      "path": "src/radio_profile.cpp",
+      "sha256": "45cd7a3108bc00cb35962835dc1ed2528d56f0f68f0affd6baa0eb87154d4d36"
+    },
+    {
+      "path": "src/radio_profile.h",
+      "sha256": "fee0f6f46521768f406e1254ac65597d278dbda2934f3d525139dfe3031d54d6"
+    },
+    {
+      "path": "src/result_files.cpp",
+      "sha256": "98d0813b995593f4d7e8300b545339fbdcc20b4fb916ec7ec426f546fab88e14"
+    },
+    {
+      "path": "src/result_files.h",
+      "sha256": "c2fec3a3b32183f3345905f9a320ff56c0a511bce78eab43a193319110272bf3"
+    },
+    {
+      "path": "src/rpi/armc-cppstubs.cpp",
+      "sha256": "707fd862e4f390243f48b50735bac4b44bfd8855a38737ccf72a1fcf0d1692c9"
+    },
+    {
+      "path": "src/rpi/armc-cstartup.c",
+      "sha256": "5cac5d6529f22d7551887c062f1255f288e841aebcb0adf2f531531fd661525d"
+    },
+    {
+      "path": "src/rpi/armc-cstubs.c",
+      "sha256": "9dcd5129ba3bb9fd3279b51ad731602ed02d853125fff04cb5eab0f906ec5824"
+    },
+    {
+      "path": "src/rpi/armc-start.S",
+      "sha256": "3fb723b846e26be6d240dcd9995d66f6108fa2267e6170d0c9ea77975ae48419"
+    },
+    {
+      "path": "src/rpi/bcm2835int.h",
+      "sha256": "028afac18f64f0ba3419f6a40ac1f84424572c47d38aee447bc4856df40dd0f5"
+    },
+    {
+      "path": "src/rpi/cache.c",
+      "sha256": "4a4520278bea4f3c6a25bdccedbf6e8b68a3a620fb199b2f207ccd25a6bb5994"
+    },
+    {
+      "path": "src/rpi/cache.h",
+      "sha256": "e751c944b54ee14515391ea91317818928ea0b3b9818508cb43f17a5b5c1ca8a"
+    },
+    {
+      "path": "src/rpi/diskio.cpp",
+      "sha256": "064b443d2dd233cd660213c6babc63c6f251cc7ce7da3751ec00c2bc9d57eb05"
+    },
+    {
+      "path": "src/rpi/diskio.h",
+      "sha256": "213ac18e8580d5ddefa27cb33c0ec8d7500ffd05dd74e81a1e632eb8a65c9a62"
+    },
+    {
+      "path": "src/rpi/emmc.cpp",
+      "sha256": "59e532678beb5e45060ef61f7b584400a6ce9672008612b028f275f90728a3cb"
+    },
+    {
+      "path": "src/rpi/emmc.h",
+      "sha256": "bd8e77eea865fed8041c01596d076acd0786e5f6ea3bca6626933d597f4e89f7"
+    },
+    {
+      "path": "src/rpi/exception.c",
+      "sha256": "77947cd0c015c0bac33d4bcde569b07cf06e3c957893cdd0b204c7e2587172e5"
+    },
+    {
+      "path": "src/rpi/interrupt.h",
+      "sha256": "efbf4e84e70748d6ad301063c35c5e3797f44b8543eb60074b17ae83ab5b6bde"
+    },
+    {
+      "path": "src/rpi/ntpclient.h",
+      "sha256": "79f3ac4be1c3d12ad6f033acd88d5dc364b68c5d20abdec04e2edd56223eb590"
+    },
+    {
+      "path": "src/rpi/performance.h",
+      "sha256": "6c3d98470caa4b4ecba4b3fb721167d3d77bb95651d53c461aa382cb38d879d5"
+    },
+    {
+      "path": "src/rpi/rpi-aux.c",
+      "sha256": "dcfdb30621b0252b6e34a49eec8b3498c2bf8c5e28516ca0edbd396abc22f9ff"
+    },
+    {
+      "path": "src/rpi/rpi-aux.h",
+      "sha256": "fae2c1e23f533992bd011fc3f8f7fdda5d79a438e1f8c9c028f0a177b7f4b757"
+    },
+    {
+      "path": "src/rpi/rpi-base.h",
+      "sha256": "f76b4b3cf7907cdea52ba9cb555d7a88353d2e0ca3aebd03d6bd19d4ed0113aa"
+    },
+    {
+      "path": "src/rpi/rpi-gpio.c",
+      "sha256": "b806a002ff126c981064e11a7eef8152a4cf768c52a4b127ff674c6f85f8414e"
+    },
+    {
+      "path": "src/rpi/rpi-gpio.h",
+      "sha256": "299a50b60ca09b351f5e4d00d9c946b55e2083c23bd23dc3ffbdc3b177decbf5"
+    },
+    {
+      "path": "src/rpi/rpi-i2c.h",
+      "sha256": "300e7019482a5d8a7656004b1ff6d0b0f639ce05b8c0315a898a3f314ec1c909"
+    },
+    {
+      "path": "src/rpi/rpi-interrupts.h",
+      "sha256": "5f4aa37a8323d05bb86605e6f3a22b6bddd24bb78a69eb52bceac49eb4a14057"
+    },
+    {
+      "path": "src/rpi/rpi-mailbox-interface.c",
+      "sha256": "12c971ffb190320edac083f5569ad7f489becfeb984d2646a61d775d57266215"
+    },
+    {
+      "path": "src/rpi/rpi-mailbox-interface.h",
+      "sha256": "bfd15a1baf681c48dad67ab4b0000f51a3e2cb2cb5a8e4c22dfe21fda93b9b1b"
+    },
+    {
+      "path": "src/rpi/rpi-mailbox.c",
+      "sha256": "3878b877408d8e32db41f2842b886f92e327b8befa746808338433fb2c75d57d"
+    },
+    {
+      "path": "src/rpi/rpi-mailbox.h",
+      "sha256": "fa79e9538262e4d141740f76d0947166e11383dc3d226be7440f0f5f797a6e45"
+    },
+    {
+      "path": "src/rpi/rpihardware.h",
+      "sha256": "11fc9a8b6d1af2dff876356f6e88464aa952499b568afa94ad85b8c5f61983e6"
+    },
+    {
+      "path": "src/rpi/spinlock.h",
+      "sha256": "a444faf726712a25a42debffc1756ab6049d7177ea89ee70c5cd5fd76fef1100"
+    },
+    {
+      "path": "src/rpi/startup.h",
+      "sha256": "3faef36fa0c503c60971880aa209542e479343a5308828b88fed267f45ddb22d"
+    },
+    {
+      "path": "src/rpi/timer.h",
+      "sha256": "29b1e18d9946f01aedc3bae4c9c4f82cd2c63e587f2f615a3ac197acceb510bd"
+    },
+    {
+      "path": "src/rtc_fatfs.cpp",
+      "sha256": "292274d4386326059e9b33d047293ca0a811230bd5501d0b7b4d5166cfa3d6ca"
+    },
+    {
+      "path": "src/rtc_fatfs.h",
+      "sha256": "62261ab3d0c0334e8ee184bdab6f62d6eb4c6c803788a01d833866f14f9b3d9a"
+    },
+    {
+      "path": "src/rtc_file.cpp",
+      "sha256": "8a09fd9fec340cf86c5ddec62daa985b5e2da76c223485c919b7cb2327843a70"
+    },
+    {
+      "path": "src/rtc_file.h",
+      "sha256": "f9f07ee8aca3d09b9bbb69c650aafe2bba00d0a24967fc085e5739cf8c686695"
+    },
+    {
+      "path": "src/types.h",
+      "sha256": "0f318b5f60d656b2db9a76494b75a361a4f095b55f357ba7427f6a9ac314ff65"
+    },
+    {
+      "path": "src/ui/xga_font_data.c",
+      "sha256": "1395c7f58a35dd49cb5d3d79c64251157c6457ad5a88ae18324b9ca6401b96bd"
+    },
+    {
+      "path": "src/ui/xga_font_data.h",
+      "sha256": "ab6c5f9c3a63d044483ef0f7748104a8dff2726da556c353c191af296f1c05ac"
+    }
+  ]
+}
