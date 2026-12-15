@@ -15,31 +15,29 @@ Start with [build instructions](docs/BUILD.md), then use either the
 states which claims have hardware evidence. See [third-party notices](THIRD-PARTY.md)
 for source and firmware licenses.
 
-## Board support and validation
+## Hardware-verified behavior
 
-Hardware capability and tested software behavior are different. The table
-below describes the current implementation and recorded hardware tests.
+Only the following board/feature combinations have recorded hardware results.
+Counts refer to the specific PoC versions listed, not every later build.
 
-| Raspberry Pi | Onboard Wi-Fi hardware | Wi-Fi/NTP validation | Second-kernel validation |
-|---|---|---|---|
-| 3 Model B | 2.4 GHz, 802.11n | Passed on hardware | One successful v0.6 smoke-kernel run |
-| 3 Model A+ | 2.4/5 GHz, 802.11b/g/n/ac | Passed on hardware | Pending |
-| 3 Model B+ | 2.4/5 GHz, 802.11b/g/n/ac | Profile implemented; hardware test pending | Pending |
-| Zero 2 W | 2.4 GHz, 802.11b/g/n | Passed on hardware | Pending |
+| Raspberry Pi | Recorded hardware evidence |
+|---|---|
+| 3 Model B | v0.4 Wi-Fi/NTP and completion: 2/2 PASS; v0.5 RTC-file TEST: 2/2 PASS; v0.6 smoke-kernel handoff: 1/1 PASS |
+| 3 Model A+ | v0.4 Wi-Fi/NTP and completion: 3/3 PASS |
+| Zero 2 W | v0.4 Wi-Fi/NTP and completion: 4/4 PASS |
 
-The Zero 2 W profile handles the SYN43436S and SYN43436P firmware variants;
-this does not mean every board/radio revision has been physically tested.
-Zero W/ARMv6 is deferred. Pi 4, Pi 400, Pi 5, USB Wi-Fi adapters and Ethernet
-are not supported by this build. A working loader does not establish that
-the target PiCMD itself supports the same board.
+The user also confirmed startup of the actual PiCMD emulator and loading of
+the saved RTC time. The board and exact build hashes for that integration
+run were not recorded; it is not added to the per-board counts above.
 
-Radio specifications: [Pi 3B](https://www.raspberrypi.com/news/raspberry-pi-product-series-explained/),
-[Pi 3A+](https://www.raspberrypi.com/products/raspberry-pi-3-model-a-plus/),
-[Pi 3B+](https://www.raspberrypi.com/products/raspberry-pi-3-model-b-plus/),
-[Zero 2 W](https://www.raspberrypi.com/documentation/computers/zero.html).
-The recorded tests do not establish 5 GHz, DFS, channel-width, throughput,
-or every regulatory-domain combination. The firmware selects the connection;
-there is currently no configuration option for a fixed band or channel.
+Pi 3B+ has no hardware validation record and is not included in verified
+support. A code profile alone is not proof of working hardware. Handoff on
+Pi 3A+ and Zero 2 W, other radio revisions, and the same behavior on every
+later build are not established by the recorded runs. Zero W is deferred.
+
+No 5 GHz, DFS, channel-width, throughput or cross-country compatibility claim
+is made. There is no configuration option for a fixed band or channel.
+See [VALIDATION.md](docs/VALIDATION.md) for the evidence and remaining limits.
 
 ## Network requirements
 
@@ -101,7 +99,9 @@ are not included in the diagnostic JSON.
 
 The distributed chain-test archive includes a **smoke-test kernel.img**,
 not PiCMD. Do not copy that file over a real PiCMD installation accidentally.
-Full integration with the actual PiCMD emulator still needs a hardware test.
+Startup of the actual PiCMD and loading of the saved time into its RTC have
+been confirmed by the user; see the scope of that report in
+[VALIDATION.md](docs/VALIDATION.md).
 
 ## Time, diagnostics and failure handling
 

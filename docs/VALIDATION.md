@@ -18,11 +18,18 @@ results create JSON and readback files. RTC writes remain independent.
 
 ## Hardware evidence from the original PoC
 
-| Build/feature | Pi 3B | Pi 3A+ | Zero 2 W | Pi 3B+ |
-|---|---|---|---|---|
-| v0.4 Wi-Fi/NTP and completion | 2/2 PASS | 3/3 PASS | 4/4 PASS | Not tested |
-| v0.5 RTC-file TEST mode | 2/2 PASS | Not tested | Not tested | Not tested |
-| v0.6 independent-kernel handoff | 1/1 PASS | Not tested | Not tested | Not tested |
+| Board | Build/feature | Recorded result |
+|---|---|---|
+| Pi 3B | v0.4 Wi-Fi/NTP and completion | 2/2 PASS |
+| Pi 3A+ | v0.4 Wi-Fi/NTP and completion | 3/3 PASS |
+| Zero 2 W | v0.4 Wi-Fi/NTP and completion | 4/4 PASS |
+| Pi 3B | v0.5 RTC-file TEST mode | 2/2 PASS |
+| Pi 3B | v0.6 independent-kernel handoff | 1/1 PASS |
+
+Pi 3B+ is not hardware-verified and is excluded from the verified-support
+table. No per-board chainloading result is established for Pi 3A+ or Zero 2 W.
+These counts apply to the listed versions and must not be extrapolated to
+all supported code profiles, radio revisions or later binaries.
 
 The v0.6 loader was `v0.6-wifiboot-chain-29020238579f`, probe
 `v0.6-chain-probe-8bf58047b302`, Pi 3B revision 00a02082. The loader prepared
@@ -52,7 +59,18 @@ Generated loader: `v0.7-wifiboot-results-127886437742`, SHA256
 Generated probe: `v0.7-chain-probe-c4089ef762cb`, SHA256
 `13a4c4d723c69adc6514fe939ebbeb78d50dc288b4d6e30e8b671e38fd3a4bc2`.
 
-Actual PiCMD emulator integration, its RTC through the normal drive interface,
-5 GHz operation, repeated handoffs across all boards, and power-loss FAT
-behavior remain outside the established hardware evidence. Zero W is deferred.
+## Actual PiCMD integration: user-confirmed
+
+After the smoke-kernel tests, the user confirmed that WiFiBoot starts the
+actual PiCMD emulator and separately confirmed that the saved time was loaded
+into PiCMD's RTC. This is a reported successful end-to-end
+Wi-Fi/NTP → time file → PiCMD startup → RTC restore test.
+
+The board, loader/target build hashes, number of attempts, observation method
+and clock error were not supplied for this run. No raw integration log was
+provided. Do not infer a per-board count or verification through IEC from this
+report. The measured smoke-test counts above remain unchanged.
+
+5 GHz operation, repeated handoffs across all boards, quantitative RTC accuracy
+and power-loss FAT behavior still require further validation. Zero W is deferred.
 Private raw card logs are intentionally excluded from this commit-ready tree.

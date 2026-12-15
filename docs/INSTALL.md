@@ -2,8 +2,10 @@
 
 WiFiBoot runs first, writes local network time to `/PICMD-RTC.TXT`, and starts
 your PiCMD `kernel.img`. The target must include the PiCMD PR #30 RTC-file
-reader and use the supported ARM32 entry profile. Full emulator integration
-remains to be physically verified; the standalone smoke kernel has booted.
+reader and use the supported ARM32 entry profile. The user has confirmed
+startup of the actual PiCMD and loading of the saved time into its RTC.
+The board and exact builds for that integration run were not recorded;
+see [VALIDATION.md](VALIDATION.md) for the evidence and its limits.
 
 1. Back up the entire FAT32 card, especially `config.txt`, `options.txt`,
    `kernel.img`, the ROM, disk images and any existing RTC file.
